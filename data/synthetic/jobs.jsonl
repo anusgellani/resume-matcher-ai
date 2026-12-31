@@ -1,0 +1,60 @@
+{"job_id": "J001", "title": "ML Engineer", "required_skills": ["Machine Learning", "scikit-learn", "Python"], "preferred_skills": ["SQL", "Docker"], "created_at": "2026-02-06T20:51:20+00:00"}
+{"job_id": "J002", "title": "Backend Developer", "required_skills": ["Python", "fastapi", "Git"], "preferred_skills": ["REST APIs", "SQL"], "created_at": "2026-01-21T18:54:47+00:00"}
+{"job_id": "J003", "title": "ML Engineer", "required_skills": ["scikit-learn", "Python", "Docker"], "preferred_skills": ["MySQL", "Pandas"], "created_at": "2026-01-03T12:59:08+00:00"}
+{"job_id": "J004", "title": "Data Analyst", "required_skills": ["Python", "MySQL", "pandas"], "preferred_skills": ["Power BI", "Statistics"], "created_at": "2026-01-14T16:01:56+00:00"}
+{"job_id": "J005", "title": "Frontend Developer", "required_skills": ["React", "TS", "Git"], "preferred_skills": ["HTML", "JS"], "created_at": "2026-04-19T10:26:31+00:00"}
+{"job_id": "J006", "title": "ML Engineer", "required_skills": ["scikit-learn", "Machine Learning", "Pandas"], "preferred_skills": ["SQL", "Docker"], "created_at": "2026-04-17T19:33:53+00:00"}
+{"job_id": "J007", "title": "Frontend Developer", "required_skills": ["CSS", "TS", "HTML"], "preferred_skills": ["React", "Git"], "created_at": "2026-03-28T21:30:00+00:00"}
+{"job_id": "J008", "title": "Full Stack Developer", "required_skills": ["Node.js", "Docker", "React.js"], "preferred_skills": ["Javascript", "Git"], "created_at": "2026-04-18T12:15:26+00:00"}
+{"job_id": "J009", "title": "Full Stack Developer", "required_skills": ["React", "JS", "sql server"], "preferred_skills": ["docker", "Git"], "created_at": "2026-01-15T23:47:07+00:00"}
+{"job_id": "J010", "title": "Full Stack Developer", "required_skills": ["MySQL", "Docker", "js "], "preferred_skills": ["Git", "React"], "created_at": "2026-03-16T06:31:06+00:00"}
+{"job_id": "J011", "title": "ML Engineer", "required_skills": ["SQL", "Docker", "Python"], "preferred_skills": ["Pandas", "Machine Learning"], "created_at": "2026-02-26T06:29:12+00:00"}
+{"job_id": "J012", "title": "Data Analyst", "required_skills": ["statistics ", "Power BI", "Excel"], "preferred_skills": ["SQL", "Pandas"], "created_at": "2026-04-19T14:30:32+00:00"}
+{"job_id": "J013", "title": "Frontend Developer", "required_skills": ["JavaScript", "HTML", "CSS"], "preferred_skills": ["react", "Git"], "created_at": "2026-01-22T20:25:37+00:00"}
+{"job_id": "J014", "title": "Full Stack Developer", "required_skills": ["git ", "SQL", "NODE.JS"], "preferred_skills": ["docker", "JavaScript"], "created_at": "2026-02-15T08:08:25+00:00"}
+{"job_id": "J015", "title": "Full Stack Developer", "required_skills": ["JS", "React.js", "Docker"], "preferred_skills": ["Node.js", "Git"], "created_at": "2026-04-02T11:54:21+00:00"}
+{"job_id": "J016", "title": "Data Analyst", "required_skills": ["Statistics", "Pandas", "sql"], "preferred_skills": ["Excel", "power bi"], "created_at": "2026-01-12T16:07:59+00:00"}
+{"job_id": "J017", "title": "Data Analyst", "required_skills": ["Pandas", "Python", "Statistics"], "preferred_skills": ["SQL", "power bi"], "created_at": "2026-02-26T19:07:41+00:00"}
+{"job_id": "J018", "title": "Full Stack Developer", "required_skills": ["SQL", "Git", "Javascript"], "preferred_skills": ["Docker", "React.js"], "created_at": "2026-04-08T05:12:06+00:00"}
+{"job_id": "J019", "title": "Full Stack Developer", "required_skills": ["Docker", "React", "node.js"], "preferred_skills": ["Git", "MySQL"], "created_at": "2026-01-13T00:59:10+00:00"}
+{"job_id": "J020", "title": "Data Analyst", "required_skills": ["Pandas", "Excel", "SQL"], "preferred_skills": ["Python", "statistics "], "created_at": "2026-04-12T02:43:15+00:00"}
+{"job_id": "J021", "title": "Full Stack Developer", "required_skills": ["Git", "React", "MySQL"], "preferred_skills": ["Docker", "JAVASCRIPT"], "created_at": "2026-02-10T03:33:31+00:00"}
+{"job_id": "J022", "title": "Frontend Developer", "required_skills": ["Git", "typescript ", "REACT"], "preferred_skills": ["css", "Javascript"], "created_at": "2026-04-19T05:23:38+00:00"}
+{"job_id": "J023", "title": "Full Stack Developer", "required_skills": ["sql server", "React", "NodeJS"], "preferred_skills": ["JavaScript", "Git"], "created_at": "2026-01-26T13:02:53+00:00"}
+{"job_id": "J024", "title": "ML Engineer", "required_skills": ["PANDAS", "sklearn", "Machine Learning"], "preferred_skills": ["Docker", "MySQL"], "created_at": "2026-04-03T00:17:12+00:00"}
+{"job_id": "J025", "title": "Backend Developer", "required_skills": ["FastAPI", "Docker", "Git"], "preferred_skills": ["SQL", "REST APIs"], "created_at": "2026-03-30T20:18:50+00:00"}
+{"job_id": "J026", "title": "Data Analyst", "required_skills": ["Statistics", "Pandas", "SQL"], "preferred_skills": ["Python", "Power BI"], "created_at": "2026-03-29T16:39:11+00:00"}
+{"job_id": "J027", "title": "Backend Developer", "required_skills": ["Git", "Docker", "Python"], "preferred_skills": ["REST APIs", "FastAPI"], "created_at": "2026-03-27T08:28:10+00:00"}
+{"job_id": "J028", "title": "ML Engineer", "required_skills": ["Python", "MySQL", "ml "], "preferred_skills": ["Pandas", "scikit-learn"], "created_at": "2026-01-18T13:29:04+00:00"}
+{"job_id": "J029", "title": "Data Analyst", "required_skills": ["sql server", "python", "Statistics"], "preferred_skills": ["Power BI", "Pandas"], "created_at": "2026-01-24T23:45:28+00:00"}
+{"job_id": "J030", "title": "ML Engineer", "required_skills": ["Machine Learning", "pandas ", "sql "], "preferred_skills": ["Python", "scikit-learn"], "created_at": "2026-03-07T02:06:47+00:00"}
+{"job_id": "J031", "title": "Data Analyst", "required_skills": ["Python", "Excel", "SQL"], "preferred_skills": ["Power BI", "pandas"], "created_at": "2026-01-01T16:27:52+00:00"}
+{"job_id": "J032", "title": "Data Analyst", "required_skills": ["excel", "Pandas", "Power BI"], "preferred_skills": ["Statistics", "Python"], "created_at": "2026-03-27T19:17:18+00:00"}
+{"job_id": "J033", "title": "ML Engineer", "required_skills": ["ML", "Python", "Docker"], "preferred_skills": ["sql", "scikit-learn "], "created_at": "2026-03-09T18:33:01+00:00"}
+{"job_id": "J034", "title": "Full Stack Developer", "required_skills": ["git", "Docker", "Node.js"], "preferred_skills": ["sql server", "REACT.JS"], "created_at": "2026-01-07T23:01:36+00:00"}
+{"job_id": "J035", "title": "Full Stack Developer", "required_skills": ["REACT", "Git", "SQL"], "preferred_skills": ["Docker", "JavaScript"], "created_at": "2026-02-10T14:14:53+00:00"}
+{"job_id": "J036", "title": "Full Stack Developer", "required_skills": ["SQL", "Git", "React"], "preferred_skills": ["Node.js", "Docker"], "created_at": "2026-01-26T04:30:25+00:00"}
+{"job_id": "J037", "title": "Frontend Developer", "required_skills": ["JavaScript", "Git", "ts"], "preferred_skills": ["React.js", "css"], "created_at": "2026-02-10T06:13:54+00:00"}
+{"job_id": "J038", "title": "Full Stack Developer", "required_skills": ["Git", "Docker", "react"], "preferred_skills": ["Javascript", "SQL"], "created_at": "2026-03-06T17:12:39+00:00"}
+{"job_id": "J039", "title": "Data Analyst", "required_skills": ["SQL", "Excel", "Power BI"], "preferred_skills": ["pandas", "Statistics"], "created_at": "2026-04-15T06:27:00+00:00"}
+{"job_id": "J040", "title": "ML Engineer", "required_skills": ["docker", "sklearn", "Python"], "preferred_skills": ["Pandas", "machine-learning "], "created_at": "2026-03-10T15:52:28+00:00"}
+{"job_id": "J041", "title": "Backend Developer", "required_skills": ["SQL", "REST APIs", "Python"], "preferred_skills": ["FastAPI", "Git"], "created_at": "2026-01-17T20:30:25+00:00"}
+{"job_id": "J042", "title": "Backend Developer", "required_skills": ["sql server", "python ", "FastAPI"], "preferred_skills": ["Git", "Docker"], "created_at": "2026-04-09T06:06:22+00:00"}
+{"job_id": "J043", "title": "Full Stack Developer", "required_skills": ["React", "Node.js", "JS"], "preferred_skills": ["Docker", "sql server"], "created_at": "2026-02-09T20:14:28+00:00"}
+{"job_id": "J044", "title": "Backend Developer", "required_skills": ["Git", "sql server", "Python"], "preferred_skills": ["REST APIs", "FastAPI"], "created_at": "2026-02-10T17:57:06+00:00"}
+{"job_id": "J045", "title": "Frontend Developer", "required_skills": ["HTML", "JavaScript", "TypeScript"], "preferred_skills": ["Git", "css "], "created_at": "2026-02-10T02:43:13+00:00"}
+{"job_id": "J046", "title": "Full Stack Developer", "required_skills": ["Git", "REACT", "sql server"], "preferred_skills": ["JavaScript", "Docker"], "created_at": "2026-01-06T15:06:56+00:00"}
+{"job_id": "J047", "title": "Data Analyst", "required_skills": ["statistics", "Python", "Pandas"], "preferred_skills": ["Excel", "sql server"], "created_at": "2026-04-14T14:13:11+00:00"}
+{"job_id": "J048", "title": "Full Stack Developer", "required_skills": ["Docker", "SQL", "Git"], "preferred_skills": ["JavaScript", "React"], "created_at": "2026-01-28T21:47:29+00:00"}
+{"job_id": "J049", "title": "Data Analyst", "required_skills": ["Power BI", "SQL", "Statistics"], "preferred_skills": ["Excel", "Pandas"], "created_at": "2026-03-10T05:49:58+00:00"}
+{"job_id": "J050", "title": "Data Analyst", "required_skills": ["Pandas", "SQL", "Python"], "preferred_skills": ["Power BI", "Statistics"], "created_at": "2026-02-28T15:58:21+00:00"}
+{"job_id": "J051", "title": "Data Analyst", "required_skills": ["SQL", "Python", "excel "], "preferred_skills": ["Statistics", "Power BI"], "created_at": "2026-03-26T12:53:43+00:00"}
+{"job_id": "J052", "title": "ML Engineer", "required_skills": ["pandas ", "Python", "docker"], "preferred_skills": ["machine-learning", "sql"], "created_at": "2026-03-28T10:51:28+00:00"}
+{"job_id": "J053", "title": "Frontend Developer", "required_skills": ["React", "typescript ", "JavaScript"], "preferred_skills": ["CSS", "HTML"], "created_at": "2026-03-29T23:00:49+00:00"}
+{"job_id": "J054", "title": "Full Stack Developer", "required_skills": ["SQL", "react.js", "JavaScript"], "preferred_skills": ["git", "Docker"], "created_at": "2026-04-29T17:45:12+00:00"}
+{"job_id": "J055", "title": "Full Stack Developer", "required_skills": ["JavaScript", "React", "Docker"], "preferred_skills": ["SQL", "node js"], "created_at": "2026-04-25T14:21:46+00:00"}
+{"job_id": "J056", "title": "Full Stack Developer", "required_skills": ["MYSQL", "Node.js", "REACT"], "preferred_skills": ["DOCKER", "JavaScript"], "created_at": "2026-01-27T01:46:41+00:00"}
+{"job_id": "J057", "title": "ML Engineer", "required_skills": ["Pandas", "SQL", "machine learning"], "preferred_skills": ["Docker", "scikit-learn"], "created_at": "2026-04-18T04:44:22+00:00"}
+{"job_id": "J058", "title": "Full Stack Developer", "required_skills": ["SQL", "Git", "react"], "preferred_skills": ["JavaScript", "Docker"], "created_at": "2026-04-21T07:46:08+00:00"}
+{"job_id": "J059", "title": "Full Stack Developer", "required_skills": ["SQL", "Git", "Javascript"], "preferred_skills": ["React", "docker"], "created_at": "2026-02-17T14:51:38+00:00"}
+{"job_id": "J060", "title": "Data Analyst", "required_skills": ["Statistics", "power bi", "Python"], "preferred_skills": ["Excel", "Pandas"], "created_at": "2026-02-27T05:01:08+00:00"}
